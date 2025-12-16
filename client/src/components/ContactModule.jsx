@@ -2,8 +2,12 @@ import { motion } from "framer-motion";
 
 const ContactModule = () => {
   const handleDownloadResume = () => {
-    // This will trigger a download - replace with actual resume link
-    window.open("/resume.pdf", "_blank");
+    const link = document.createElement("a");
+    link.href = `${import.meta.env.BASE_URL}resume.pdf`;
+    link.download = "Samit_Yasir_Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   return (

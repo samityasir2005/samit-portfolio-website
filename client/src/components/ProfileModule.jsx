@@ -38,9 +38,9 @@ const ProfileModule = () => {
           <div className="flex items-center gap-4">
             {/* Profile Image/Memoji */}
             <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shadow-lg border-2 border-blue-400/30">
-              <img 
-                src={profileImage} 
-                alt="Samit Yasir" 
+              <img
+                src={profileImage}
+                alt="Samit Yasir"
                 className="w-full h-full object-cover"
               />
             </div>
